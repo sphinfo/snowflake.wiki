@@ -5,6 +5,6 @@ Welcome to the snowflake wiki!
 ---
 
 목차
-- [데이터 사전](#)
+- [데이터 사전](데이터 사전)
 - [사용법](#)
 - [FAQ](#)
